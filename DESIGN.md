@@ -71,7 +71,7 @@ Font loading: `next/font/google` in `app/layout.tsx`; Bricolage Grotesque is loa
 ## 3. Section blueprints
 
 1. **Hero** — poster-scale name; supporting sentence states role; one primary action ("See selected work"); secondary link "Email me"; proof row below. Mobile order: title → lead/actions → stats → full-bleed portrait. Desktop: 7-column title/copy/stats left, 5-column greyscale portrait filling the right three rows.
-2. **Selected Work** — three featured projects as large asymmetric rows (KVStore uses a type panel on ink in place of a screenshot) alternating media/text (real screenshots in square-cornered frames), each with outcome line, tech tags, live + code links.
+2. **Selected Work** — four featured projects as large asymmetric rows (KVStore uses a type panel on ink in place of a screenshot) alternating media/text (real screenshots in square-cornered frames), each with outcome line, tech tags, live + code links.
 3. **More Projects** — compact editorial list/table of remaining projects with hover tone shift; rows link to GitHub/demo; no identical cards.
 4. **About / Proof** — two-column: narrative intro left, highlights list right on ink section or surface; numbers set as statement typography.
 5. **Experience** — role rows (meta left, description + achievements right); paper field.
