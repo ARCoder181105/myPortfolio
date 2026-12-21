@@ -19,6 +19,12 @@
 .DS_Store
 *.pem
 
+# taste-skill local QA artifacts
+/.taste-skill/
+
+# local agent skills (tracked via skills-lock.json)
+/.agents/
+
 # debug
 npm-debug.log*
 yarn-debug.log*
