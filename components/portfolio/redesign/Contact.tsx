@@ -172,6 +172,7 @@ export function Contact() {
                       placeholder="Your message..."
                       rows={5}
                       required
+                      data-lenis-prevent
                       className="min-h-[140px] resize-none rounded-none border-0 bg-surface px-4 py-3 text-[17px] text-ink shadow-none placeholder:text-ink-soft/60 focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-0"
                     />
                   </div>
