@@ -14,18 +14,20 @@ Content was updated 2026-12-21 from Aditya's LaTeX resume. Facts below are curre
 - Highlights: 800+ problems across Codeforces, LeetCode, CodeChef; Reliance Foundation Scholar
 - Featured projects (Selected Work): KVStore, FuncAtlas, PRISM, Document Insight System
 - More projects: AI-Powered Ticket Management System, VolunFlow, SubTracker, LinkLy, Tourist Safety Platform, netdiag
-- Skills groups: Programming Languages (Go, C++, Python, Java, JavaScript, TypeScript, SQL), Backend and Data (REST APIs, Node.js, Fastify, FastAPI, PostgreSQL, SQLite), AI and ML (LangChain, LangGraph, RAG pipelines, ChromaDB, TensorFlow, SHAP), Frontend (React, Next.js, Tailwind), Cloud and Tools (AWS, Docker, Linux, Git, GitHub Actions, Prometheus, k6), Concepts (Distributed Systems, OOD, Concurrency, Fault Tolerance, OOD)
+- Skills groups: Programming Languages (Go, C++, Python, Java, JavaScript, TypeScript, SQL), Backend and Data (REST APIs, Node.js, Fastify, FastAPI, PostgreSQL, SQLite), AI and ML (LangChain, LangGraph, RAG pipelines, ChromaDB, TensorFlow, SHAP), Frontend (React, Next.js, Tailwind), Cloud and Tools (AWS, Docker, Linux, Git, GitHub Actions, Prometheus, k6), Concepts (Distributed Systems, Object-Oriented Design, Concurrency, Fault Tolerance)
 
 ## Media
-- `public/me.jpg` — hero portrait
-- `public/funcatlas.png` — real canvas screenshot from the funcatlas repo (`apps/web/public/canvas-light.png`)
-- `public/pdf-rag.png` — Document Insight System screenshot (existing)
+- `public/me.webp` — cropped upper-body hero portrait (4:5 grayscale)
+- `public/kvstore.webp` — KVStore Admin dashboard screenshot
+- `public/funcatlas.webp` — real canvas screenshot from the funcatlas repo (`apps/web/public/canvas-light.png`)
+- `public/prism.webp` — PRISM Model Benchmark dashboard screenshot
+- `public/pdf-rag.webp` — Document Insight System screenshot (existing)
 - `public/gsoc-logo.svg` — official Google Summer of Code lockup, shown beside the GSoC experience entry
 
 ## Remaining placeholders
 - [ ] Résumé Drive link: confirm it points to the latest PDF built from the LaTeX resume
 - [ ] Review social links still active (X account especially)
-- [ ] Replace `me.jpg` if a better portrait exists
+- [ ] Replace `me.webp` if a better portrait exists
 
 ## Copy deck (live)
 
@@ -46,7 +48,7 @@ Content was updated 2026-12-21 from Aditya's LaTeX resume. Facts below are curre
 
 **About**
 - H2: `About`
-- Statement intro, highlights list (incl. AI pipelines with RAG, LangChain, LangGraph), proof figures: `9.22` CGPA, `800+` problems, `4` systems.
+- Statement intro, highlights list (incl. AI pipelines with RAG, LangChain, LangGraph), proof figures: `9.22` CGPA, `1%` top finish (Adobe Hackathon), `100` change-request reviews (GSoC 2026).
 
 **Experience**
 - H2: `Experience`

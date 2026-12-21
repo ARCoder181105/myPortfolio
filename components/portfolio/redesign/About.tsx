@@ -1,14 +1,10 @@
 import { portfolioConfig } from '@/config/portfolio';
 import { Reveal } from './Reveal';
 
-const featuredCount = portfolioConfig.projects.filter(
-  (project) => project.featured
-).length;
-
 const proof = [
   { value: '9.22', label: 'CGPA, computer engineering' },
-  { value: '800+', label: 'DSA problems solved' },
-  { value: `${featuredCount}`, label: 'Systems built end to end' },
+  { value: '1%', label: 'Top finish, Adobe Hackathon 2025' },
+  { value: '100', label: 'Change-request reviews, GSoC 2026' },
 ];
 
 export function About() {

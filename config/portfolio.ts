@@ -100,7 +100,7 @@ export const portfolioConfig = {
       title: "KVStore",
       description:
         "A distributed key-value store built from scratch in Go, with a 16-way sharded engine that reaches 53M in-process reads per second, append-only file persistence with atomic snapshots, and Raft consensus implemented from scratch, recovering from leader failure in 204 to 334 ms.",
-      image: "",
+      image: "kvstore.webp",
       tags: ["Go", "Raft", "TCP", "AOF", "Prometheus", "Grafana"],
       demoUrl: "",
       githubUrl: "https://github.com/ARCoder181105/kvstore",
@@ -130,7 +130,7 @@ export const portfolioConfig = {
       title: "PRISM",
       description:
         "An AI-driven manufacturing intelligence system for pharmaceutical tablet production, built for the National AI/ML Hackathon by AVEVA. A stacking ensemble predicts seven quality and energy targets before a batch completes at 0.95 R-squared, LSTM and Isolation Forest models flag energy anomalies mid-batch, and SHAP values explain every prediction in a six-tab dashboard.",
-      image: "",
+      image: "prism.webp",
       tags: ["Python", "XGBoost", "TensorFlow", "SHAP", "FastAPI", "Next.js"],
       demoUrl: "",
       githubUrl: "https://github.com/ARCoder181105/prism",
@@ -143,7 +143,7 @@ export const portfolioConfig = {
         "An AI platform that turns unstructured PDF libraries into searchable knowledge bases, with heading-anchored chunking, Gemini embeddings, ChromaDB vector indexing, and cross-encoder reranking. A LightGBM classifier detects document structure from 150K+ labeled lines. Selected as a finalist at Adobe India Hackathon 2025.",
       image: "pdf-rag.webp",
       tags: ["Python", "Gemini", "ChromaDB", "LightGBM", "RAG"],
-      demoUrl: "https://github.com/ARCoder181105/RAG-Powered-Doc-Explorer",
+      demoUrl: "",
       githubUrl: "https://github.com/ARCoder181105/RAG-Powered-Doc-Explorer",
       featured: true,
     },
@@ -152,7 +152,7 @@ export const portfolioConfig = {
       title: "AI-Powered Ticket Management System",
       description:
         "A ticketing system that uses Gemini AI to extract issues, assign categories, and speed up triage. Includes background jobs, email workflows, and real-time dashboards.",
-      image: "ai-agent.png",
+      image: "",
       tags: ["MERN", "Gemini AI", "Inngest", "Tailwind", "WebSockets"],
       demoUrl: "https://full-stack-ai-agent-frontend.onrender.com/",
       githubUrl: "https://github.com/ARCoder181105/Full-Stack-AI-Agent",
@@ -163,7 +163,7 @@ export const portfolioConfig = {
       title: "VolunFlow: Volunteer and NGO Platform",
       description:
         "A full-stack platform connecting volunteers and NGOs, with real-time event discovery, a GraphQL API, automated n8n workflows, Cloudinary media support, and a containerized backend.",
-      image: "volunflow.png",
+      image: "",
       tags: [
         "React",
         "Node.js",
@@ -182,7 +182,7 @@ export const portfolioConfig = {
       title: "SubTracker: Smart Subscription Manager",
       description:
         "A subscription tracker with automated email reminders, multi-currency support, and expense analytics. Built with React 19, Node.js, and OAuth authentication.",
-      image: "subTracker.png",
+      image: "",
       tags: [
         "React 19",
         "Node.js",
@@ -201,7 +201,7 @@ export const portfolioConfig = {
       title: "LinkLy: URL Shortener",
       description:
         "A URL shortener with admin authentication, click analytics, visitor tracking, and a dashboard for managing links and traffic.",
-      image: "image.png",
+      image: "",
       tags: ["React", "Node.js", "MongoDB", "Express.js", "Tailwind CSS"],
       demoUrl: "https://url-shortner-react.onrender.com/",
       githubUrl: "https://github.com/ARCoder181105/url_shortner_react",
@@ -212,7 +212,7 @@ export const portfolioConfig = {
       title: "Tourist Safety Platform: Web3 Ecosystem",
       description:
         "A tourist safety app with real-time location tracking, emergency alerts, and incident reports stored on the Avalanche blockchain. Includes a separate portal for authorities.",
-      image: "tourist.png",
+      image: "",
       tags: [
         "React",
         "Node.js",

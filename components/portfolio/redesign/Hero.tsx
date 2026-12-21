@@ -144,7 +144,7 @@ export function Hero() {
               fill
               priority
               sizes="(min-width: 768px) 40vw, 100vw"
-              className="object-cover object-center grayscale contrast-[1.06]"
+              className="object-cover object-[50%_20%] grayscale contrast-[1.06]"
             />
           </FadeIn>
         </div>
