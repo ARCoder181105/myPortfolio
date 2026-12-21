@@ -13,7 +13,7 @@ export function Footer() {
         <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div className="type-small flex flex-wrap items-baseline gap-x-6 gap-y-2">
             <p className="font-medium text-paper-on-dark">Pune, India</p>
-            <p className="text-soft-on-dark">© 2026</p>
+            <p className="text-soft-on-dark">© {new Date().getFullYear()}</p>
           </div>
 
           <nav
