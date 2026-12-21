@@ -1,20 +1,30 @@
 import './globals.css';
 import type { Metadata } from 'next';
-import { Inter, Space_Grotesk } from 'next/font/google';
+import { Bricolage_Grotesque, Instrument_Sans } from 'next/font/google';
+import { SmoothScroll } from '@/components/portfolio/redesign/SmoothScroll';
+import { Toaster } from '@/components/ui/toaster';
 
-const inter = Inter({
+// Next 13.5 lacks capsize metrics for these two Google Fonts; disable fallback override lookup to avoid error logs.
+const bricolage = Bricolage_Grotesque({
   subsets: ['latin'],
-  variable: '--font-inter',
+  weight: 'variable',
+  axes: ['opsz', 'wdth'],
+  variable: '--font-name',
+  display: 'swap',
+  adjustFontFallback: false,
 });
 
-const spaceGrotesk = Space_Grotesk({
+const instrumentSans = Instrument_Sans({
   subsets: ['latin'],
-  variable: '--font-display',
+  variable: '--font-sans',
+  display: 'swap',
+  adjustFontFallback: false,
 });
 
 export const metadata: Metadata = {
-  title: 'Aditya Rana — Full Stack Developer',
-  description: 'Full Stack Developer & Competitive Programmer building intelligent, scalable, and impactful digital systems.',
+  title: 'Aditya Rana | Software Engineer',
+  description:
+    'Software engineer and competitive programmer in Pune. Distributed systems and backend services in Go, developer tools, and AI products end to end.',
   icons: {
     icon: '/icon.svg',
   },
@@ -26,9 +36,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
-      <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans noise-overlay`} suppressHydrationWarning>
-        {children}
+    <html lang="en" suppressHydrationWarning>
+      <body className={`${bricolage.variable} ${instrumentSans.variable} font-sans`} suppressHydrationWarning>
+        <SmoothScroll>{children}</SmoothScroll>
+        <Toaster />
       </body>
     </html>
   );

@@ -4,26 +4,44 @@
 
 @layer base {
   :root {
-    --background: 240 10% 4%;
-    --foreground: 0 0% 95%;
-    --card: 240 10% 6%;
-    --card-foreground: 0 0% 95%;
-    --popover: 240 10% 6%;
-    --popover-foreground: 0 0% 95%;
-    --primary: 263 70% 58%;
-    --primary-foreground: 0 0% 100%;
-    --secondary: 240 6% 12%;
-    --secondary-foreground: 0 0% 95%;
-    --muted: 240 6% 12%;
-    --muted-foreground: 240 5% 50%;
-    --accent: 240 6% 15%;
-    --accent-foreground: 0 0% 95%;
-    --destructive: 0 84% 60%;
+    /* Design tokens — see DESIGN.md */
+    --paper: 60 14% 96%;
+    --surface: 213 27% 93%;
+    --ink: 214 51% 11%;
+    --ink-soft: 216 22% 34%;
+    --accent: 228 100% 56%;
+    --accent-ink: 0 0% 100%;
+    --paper-on-dark: 60 14% 96%;
+    --soft-on-dark: 215 18% 73%;
+
+    /* Type scale — five sizes plus the hero display */
+    --step-small: clamp(0.8125rem, 0.79rem + 0.1vw, 0.875rem);
+    --step-body: clamp(1.0625rem, 1rem + 0.25vw, 1.125rem);
+    --step-lead: clamp(1.25rem, 1.1rem + 0.65vw, 1.625rem);
+    --step-title: clamp(1.5rem, 1.35rem + 0.65vw, 1.875rem);
+    --step-head: clamp(2.5rem, 6.4vw, 5.75rem);
+    --step-display: clamp(4.5rem, 21vw, 6.75rem);
+
+    /* shadcn mappings */
+    --background: var(--paper);
+    --foreground: var(--ink);
+    --card: var(--paper);
+    --card-foreground: var(--ink);
+    --popover: var(--paper);
+    --popover-foreground: var(--ink);
+    --primary: var(--accent);
+    --primary-foreground: var(--accent-ink);
+    --secondary: var(--surface);
+    --secondary-foreground: var(--ink);
+    --muted: var(--surface);
+    --muted-foreground: var(--ink-soft);
+    --accent-foreground: var(--ink);
+    --destructive: 0 72% 46%;
     --destructive-foreground: 0 0% 100%;
-    --border: 240 6% 14%;
-    --input: 240 6% 14%;
-    --ring: 263 70% 58%;
-    --radius: 0.75rem;
+    --border: 214 20% 82%;
+    --input: 214 20% 82%;
+    --ring: var(--accent);
+    --radius: 0px;
   }
 }
 
@@ -31,132 +49,161 @@
   * {
     @apply border-border;
   }
+  html {
+    scroll-behavior: auto;
+    overflow-x: clip;
+    overscroll-behavior-x: none;
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--ink)) hsl(var(--paper));
+  }
   body {
-    @apply bg-background text-foreground antialiased;
-    font-feature-settings: "rlig" 1, "calt" 1;
+    @apply bg-paper text-ink antialiased;
+    font-kerning: normal;
+    font-variant-ligatures: common-ligatures contextual;
+    text-rendering: optimizeLegibility;
+    overflow-x: clip;
+    overscroll-behavior-x: none;
+    overflow-wrap: break-word;
+  }
+  /* Lenis */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis:not(.lenis-autoToggle).lenis-stopped {
+    overflow: clip;
+  }
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+  .lenis [data-lenis-prevent],
+  .lenis [data-lenis-prevent-wheel],
+  .lenis [data-lenis-prevent-touch],
+  .lenis [data-lenis-prevent-keyboard] {
+    overscroll-behavior: contain;
+  }
+  .lenis.lenis-smooth iframe {
+    pointer-events: none;
+  }
+
+  /* Anchor targets clear the sticky header */
+  section[id],
+  main[id] {
+    scroll-margin-top: 4rem;
+  }
+
+  /* Custom square scrollbar that sits in the palette */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--paper));
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--ink));
+    border: 2px solid hsl(var(--paper));
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--accent));
+  }
+
+  ::selection {
+    background: hsl(var(--accent));
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 2px solid hsl(var(--accent));
+    outline-offset: 3px;
   }
 }
 
-
-
-/* ===== NOISE TEXTURE ===== */
-.noise-overlay::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  pointer-events: none;
-  opacity: 0.025;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-}
-
-/* ===== TEXT REVEAL ===== */
-@keyframes text-reveal {
-  from {
-    clip-path: inset(0 100% 0 0);
-  }
-  to {
-    clip-path: inset(0 0 0 0);
+@media (min-width: 768px) {
+  :root {
+    --step-display: clamp(5.5rem, 11.5vw, 10.5rem);
   }
 }
 
-.animate-text-reveal {
-  animation: text-reveal 0.8s cubic-bezier(0.77, 0, 0.175, 1) forwards;
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-[1440px] px-5 sm:px-8 lg:px-12 xl:px-16;
+  }
+  .section-pad {
+    padding-block: clamp(5rem, 10vw, 9rem);
+  }
+  .type-display {
+    font-family: var(--font-name), system-ui, sans-serif;
+    font-weight: 800;
+    font-size: var(--step-display);
+    line-height: 0.88;
+    letter-spacing: -0.045em;
+  }
+  .type-head {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    font-weight: 700;
+    font-size: var(--step-head);
+    line-height: 1.02;
+    letter-spacing: -0.038em;
+    text-wrap: balance;
+    overflow-wrap: normal;
+  }
+  .type-title {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    font-weight: 600;
+    font-size: var(--step-title);
+    line-height: 1.18;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .type-statement {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    font-weight: 400;
+    font-size: var(--step-title);
+    line-height: 1.42;
+    letter-spacing: -0.01em;
+    text-wrap: pretty;
+  }
+  .type-lead {
+    font-size: var(--step-lead);
+    line-height: 1.45;
+    letter-spacing: -0.005em;
+    text-wrap: pretty;
+  }
+  .type-body {
+    font-size: var(--step-body);
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+  .type-small {
+    font-size: var(--step-small);
+    line-height: 1.45;
+  }
+  .type-figure {
+    font-family: var(--font-sans), system-ui, sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.625rem, 2.8vw, 2.5rem);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
 }
 
-/* ===== SHIMMER ===== */
-@keyframes shimmer {
-  0% { background-position: -200% 0; }
-  100% { background-position: 200% 0; }
-}
-
-.animate-shimmer {
-  background-size: 200% 100%;
-  animation: shimmer 3s linear infinite;
-}
-
-/* ===== FLOAT ===== */
-@keyframes float {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  33% { transform: translateY(-8px) rotate(1deg); }
-  66% { transform: translateY(4px) rotate(-1deg); }
-}
-
-.animate-float {
-  animation: float 6s ease-in-out infinite;
-}
-
-.animate-float-slow {
-  animation: float 8s ease-in-out infinite;
-}
-
-.animate-float-delayed {
-  animation: float 7s ease-in-out 2s infinite;
-}
-
-/* ===== ORBIT ===== */
-@keyframes orbit {
-  from { transform: rotate(0deg) translateX(var(--orbit-radius, 120px)) rotate(0deg); }
-  to { transform: rotate(360deg) translateX(var(--orbit-radius, 120px)) rotate(-360deg); }
-}
-
-.animate-orbit {
-  animation: orbit var(--orbit-duration, 20s) linear infinite;
-}
-
-/* ===== GRADIENT LINE ===== */
-@keyframes gradient-x {
-  0%, 100% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-}
-
-.animate-gradient-x {
-  background-size: 200% auto;
-  animation: gradient-x 3s linear infinite;
-}
-
-/* ===== EXPAND WIDTH ===== */
-@keyframes expand-width {
-  from { width: 0; }
-  to { width: 100%; }
-}
-
-/* ===== PULSE GLOW ===== */
-@keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(139, 92, 246, 0.1); }
-  50% { box-shadow: 0 0 40px rgba(139, 92, 246, 0.25); }
-}
-
-.animate-pulse-glow {
-  animation: pulse-glow 3s ease-in-out infinite;
-}
-
-/* ===== DOT PATTERN ===== */
-.dot-pattern {
-  background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-/* ===== SCROLLBAR ===== */
-::-webkit-scrollbar {
-  width: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-::-webkit-scrollbar-thumb {
-  background: rgba(139, 92, 246, 0.3);
-  border-radius: 3px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(139, 92, 246, 0.5);
-}
-
-/* ===== SELECTION ===== */
-::selection {
-  background: rgba(139, 92, 246, 0.3);
-  color: white;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
