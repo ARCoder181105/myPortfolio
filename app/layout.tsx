@@ -7,8 +7,7 @@ import { Toaster } from '@/components/ui/toaster';
 // Next 13.5 lacks capsize metrics for these two Google Fonts; disable fallback override lookup to avoid error logs.
 const bricolage = Bricolage_Grotesque({
   subsets: ['latin'],
-  weight: 'variable',
-  axes: ['opsz', 'wdth'],
+  weight: ['700', '800'],
   variable: '--font-name',
   display: 'swap',
   adjustFontFallback: false,

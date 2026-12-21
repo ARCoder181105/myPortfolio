@@ -139,7 +139,7 @@ export function Hero() {
             className="relative order-4 -mx-5 aspect-[4/5] w-[calc(100%+2.5rem)] overflow-hidden bg-surface sm:-mx-8 sm:w-[calc(100%+4rem)] md:order-none md:col-span-5 md:col-start-8 md:row-span-3 md:row-start-1 md:mx-0 md:aspect-auto md:h-full md:w-auto"
           >
             <Image
-              src="/me.jpg"
+              src="/me.webp"
               alt="Portrait of Aditya Rana"
               fill
               priority

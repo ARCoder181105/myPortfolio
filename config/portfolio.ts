@@ -7,7 +7,7 @@ export const portfolioConfig = {
     email: "adityaranawork111@gmail.com",
     phone: "",
     location: "Pune, Maharashtra, India",
-    avatar: "me.jpg",
+    avatar: "me.webp",
     resume:
       "https://drive.google.com/file/d/1NTNMtbqeY7KUxHIs6wPBgSJgnEPd7j2v/view?usp=sharing",
   },
@@ -111,7 +111,7 @@ export const portfolioConfig = {
       title: "FuncAtlas",
       description:
         "A full-stack static analysis tool that turns GitHub repositories into an interactive call graph. Tree-sitter extracts functions across languages, a deterministic resolver tags every edge as exact, name match, or unresolved instead of guessing, and a 358-file repository maps end to end in under 4 seconds.",
-      image: "funcatlas.png",
+      image: "funcatlas.webp",
       tags: [
         "Go",
         "TypeScript",
@@ -141,7 +141,7 @@ export const portfolioConfig = {
       title: "Document Insight System",
       description:
         "An AI platform that turns unstructured PDF libraries into searchable knowledge bases, with heading-anchored chunking, Gemini embeddings, ChromaDB vector indexing, and cross-encoder reranking. A LightGBM classifier detects document structure from 150K+ labeled lines. Selected as a finalist at Adobe India Hackathon 2025.",
-      image: "pdf-rag.png",
+      image: "pdf-rag.webp",
       tags: ["Python", "Gemini", "ChromaDB", "LightGBM", "RAG"],
       demoUrl: "https://github.com/ARCoder181105/RAG-Powered-Doc-Explorer",
       githubUrl: "https://github.com/ARCoder181105/RAG-Powered-Doc-Explorer",
